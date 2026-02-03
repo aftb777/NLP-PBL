@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Text Summarizer | NLP PBL</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Long Text Summarizer</h1>
+    <p class="subtitle">Paste your long text below and get a short summary</p>
+
+    <textarea
+      id="inputText"
+      placeholder="Paste your long document here..."
+    ></textarea>
+
+    <button onclick="summarizeText()">Summarize</button>
+
+    <div class="output-box">
+      <h2>Summary</h2>
+      <p id="outputText">Your summary will appear here...</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
